@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Light of Marrow Bay</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { height: 100%; overflow: hidden; }
+  body { margin: 0; background: #0b0e14; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; width: min(100vw, calc(100vh * 16 / 9)); height: auto; background: #000; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="sr-only">Point-and-click adventure. Click to walk and interact with the world. Press Q for the journal, H for a hint, M to mute sound, Escape to pause.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
